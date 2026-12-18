@@ -1,5 +1,415 @@
 [
   {
+    "title": "[경기/성남]루메라",
+    "source": "모아알림",
+    "location": "성남",
+    "url": "https://chvu.co.kr/campaign/207311",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기 용인시] 한우 쌀국수·꼬리곰탕 맛집 체험단",
+    "source": "모아알림",
+    "location": "용인",
+    "url": "https://www.onepik.kr/campaigns/3455",
+    "weekend_status": "possible",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기 용인시] 한우 쌀국수·꼬리곰탕 맛집 체험단",
+    "source": "모아알림",
+    "location": "용인",
+    "url": "https://noww.kr/campaigns/3455",
+    "weekend_status": "possible",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기 용인시] 한우 쌀국수·꼬리곰탕 맛집 체험단",
+    "source": "모아알림",
+    "location": "용인",
+    "url": "https://wowdan.kr/campaigns/3455",
+    "weekend_status": "possible",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기/성남]엘스점핑피트니스",
+    "source": "모아알림",
+    "location": "성남",
+    "url": "https://chvu.co.kr/campaign/207281",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[수원]반지공방 아뜰리에호수 수원행궁",
+    "source": "모아알림",
+    "location": "수원",
+    "url": "https://www.revu.net/campaign/1455807",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[화성] 여명 본점",
+    "source": "모아알림",
+    "location": "화성",
+    "url": "https://www.revu.net/campaign/1455767",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기 용인시] 두닷",
+    "source": "모아알림",
+    "location": "용인",
+    "url": "https://assaview.co.kr/campaign.php?cp_id=1797472862443",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기/안양] 미봉헤어 본점",
+    "source": "모아알림",
+    "location": "안양",
+    "url": "https://www.reviewplace.co.kr/pr/?id=327601&rp_apply_refresh=20260814_pc_apply_return2",
+    "weekend_status": "no",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[세무상담] 전국 온라인 전화 상담 or (광교 상현역)에서 방문 세무 상담 받아보자!!~~",
+    "source": "모아알림",
+    "location": "광교",
+    "url": "https://www.reviewplace.co.kr/pr/?id=327559&rp_apply_refresh=20260814_pc_apply_return2",
+    "weekend_status": "no",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기/화성] 아이엠제이 타임테라스점에서 다양한 피어싱과 악세사리 구경해요!",
+    "source": "모아알림",
+    "location": "화성",
+    "url": "https://www.reviewplace.co.kr/pr/?id=327547&rp_apply_refresh=20260814_pc_apply_return2",
+    "weekend_status": "no",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기/화성] 다양한 악세사리를 아이엠제이 동탄레이크꼬모점에서 구경하세요♥",
+    "source": "모아알림",
+    "location": "동탄",
+    "url": "https://www.reviewplace.co.kr/pr/?id=327544&rp_apply_refresh=20260814_pc_apply_return2",
+    "weekend_status": "no",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[수원/팔달구] 다양한 악세사리를 아이엠제이 수원 AK에서 구경해요!",
+    "source": "모아알림",
+    "location": "수원",
+    "url": "https://www.reviewplace.co.kr/pr/?id=327540&rp_apply_refresh=20260814_pc_apply_return2",
+    "weekend_status": "no",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "소담촌 롯데마트수원권선점",
+    "source": "모아알림",
+    "location": "수원",
+    "url": "https://www.mrblog.net/campaigns/1160726",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기/수원파장점] 요즘 핫한 술집♥ 생마차에서 맛있는 안주 맛보세요!",
+    "source": "모아알림",
+    "location": "수원",
+    "url": "https://www.reviewplace.co.kr/pr/?id=327523&rp_apply_refresh=20260814_pc_apply_return2",
+    "weekend_status": "no",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기/수지구청점] 요즘 핫한 술집♥ 생마차에서 맛있는 안주 맛보세요!",
+    "source": "모아알림",
+    "location": "용인",
+    "url": "https://www.reviewplace.co.kr/pr/?id=327520&rp_apply_refresh=20260814_pc_apply_return2",
+    "weekend_status": "no",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기/미금역점] 요즘 핫한 술집♥ 생마차에서 맛있는 안주 맛보세요!",
+    "source": "모아알림",
+    "location": "성남",
+    "url": "https://www.reviewplace.co.kr/pr/?id=327516&rp_apply_refresh=20260814_pc_apply_return2",
+    "weekend_status": "no",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기/수원역점] 요즘 핫한 술집♥ 생마차에서 맛있는 안주 맛보세요!",
+    "source": "모아알림",
+    "location": "수원",
+    "url": "https://www.reviewplace.co.kr/pr/?id=327514&rp_apply_refresh=20260814_pc_apply_return2",
+    "weekend_status": "no",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기 성남] 최고급머신 준비에 여심저격 스트레칭존, 넓은 프리웨이트존 공간! [카인드짐 휘트니스 헬스&PT 야탑역점] #분당헬스장 #분당pt #야탑역PT #야탑역헬스장 #카인드짐 휘트니스 헬스&PT 야…",
+    "source": "모아알림",
+    "location": "성남",
+    "url": "https://cometoplay.kr/item.php?it_id=1797475219&category_id=001",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 접속 실패: HTTPSConnectionPool(host='cometoplay.kr', port=443): Max retries exceeded with url: /item.php?it_id="
+  },
+  {
+    "title": "[경기 수원 ] 대한민국 최고의 시설에서 최고의 선생님들이 관리해주는 두피클리닉 [탑스칼프 수원점] #탈모 #두피관리 #인계동 #수원",
+    "source": "모아알림",
+    "location": "수원",
+    "url": "https://cometoplay.kr/item.php?it_id=1797475164&category_id=001",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 접속 실패: HTTPSConnectionPool(host='cometoplay.kr', port=443): Max retries exceeded with url: /item.php?it_id="
+  },
+  {
+    "title": "[경기/의왕] 따스한 꿈을 꾸는 작업실에서 힐링하고 가세요~",
+    "source": "모아알림",
+    "location": "의왕",
+    "url": "https://www.reviewplace.co.kr/pr/?id=327511&rp_apply_refresh=20260814_pc_apply_return2",
+    "weekend_status": "no",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기/성남]서현속눈썹 마이비너스",
+    "source": "모아알림",
+    "location": "성남",
+    "url": "https://chvu.co.kr/campaign/207233",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기/수원] 모벨릭스 수원지점에서 전기네발자전거 대여해보세요!",
+    "source": "모아알림",
+    "location": "수원",
+    "url": "https://www.reviewplace.co.kr/pr/?id=327480&rp_apply_refresh=20260814_pc_apply_return2",
+    "weekend_status": "no",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기/용인] 하루엔소쿠 용인동천역점에서 식사하세요!",
+    "source": "모아알림",
+    "location": "용인",
+    "url": "https://www.reviewplace.co.kr/pr/?id=327471&rp_apply_refresh=20260814_pc_apply_return2",
+    "weekend_status": "no",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[성남 분당] 서현역을 대표하는 직접 로스팅한 원두를 사용한 커피와 디저트가 맛있는 분위기 좋은 카페! [카페굿웨더 서현] #서현카페 #서현데이트 #디저트 #케이크",
+    "source": "모아알림",
+    "location": "성남",
+    "url": "https://cometoplay.kr/item.php?it_id=1797467195&category_id=001",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 접속 실패: HTTPSConnectionPool(host='cometoplay.kr', port=443): Max retries exceeded with url: /item.php?it_id="
+  },
+  {
+    "title": "[경기 성남] 분당에서 모르는사람이 없는 30년 장어명인의 고퀄리티 장어 맛집! [장어이야기 본점] #분당맛집 #장어맛집 #분당장어",
+    "source": "모아알림",
+    "location": "성남",
+    "url": "https://cometoplay.kr/item.php?it_id=1797466844&category_id=001",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 접속 실패: HTTPSConnectionPool(host='cometoplay.kr', port=443): Max retries exceeded with url: /item.php?it_id="
+  },
+  {
+    "title": "[경기/화성]올가뷰티",
+    "source": "모아알림",
+    "location": "화성",
+    "url": "https://chvu.co.kr/campaign/207227",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "노랑강정 과천중앙점",
+    "source": "모아알림",
+    "location": "과천",
+    "url": "https://www.mrblog.net/campaigns/1156478",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "오늘도,보리",
+    "source": "모아알림",
+    "location": "수원",
+    "url": "https://www.mrblog.net/campaigns/1160719",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "디라이프스타일키친 롯데백화점 동탄점",
+    "source": "모아알림",
+    "location": "동탄",
+    "url": "https://www.mrblog.net/campaigns/1161576",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "타워휘트니스&필라테스 천천점",
+    "source": "모아알림",
+    "location": "수원",
+    "url": "https://keyplat.net/review_campaign.php?cp_id=1796873445",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "타워휘트니스&필라테스 천천점",
+    "source": "모아알림",
+    "location": "수원",
+    "url": "https://keyplat.net/review_campaign.php?cp_id=1796873492",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "타워휘트니스&필라테스 천천점",
+    "source": "모아알림",
+    "location": "수원",
+    "url": "https://keyplat.net/review_campaign.php?cp_id=1796873539",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "마선생얼큰국밥 수원 영통점",
+    "source": "모아알림",
+    "location": "수원",
+    "url": "https://www.mrblog.net/campaigns/1161052",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[8만원상당/안양시,과천시, 의왕시,군포시/출장방문] 성원아이북랜드에서 북친구 책읽기습관수업 체험해보세요!",
+    "source": "모아알림",
+    "location": "군포",
+    "url": "https://www.reviewplace.co.kr/pr/?id=326434&rp_apply_refresh=20260814_pc_apply_return2",
+    "weekend_status": "no",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "석암생소금구이 수원영통점",
+    "source": "모아알림",
+    "location": "수원",
+    "url": "https://chehumy.io/review_campaign.php?cp_id=1796862798",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "고향옥얼큰순대국 호계점",
+    "source": "모아알림",
+    "location": "안양",
+    "url": "https://chehumy.io/review_campaign.php?cp_id=1797293035",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기/화성]동탄 해람심리상담센터",
+    "source": "모아알림",
+    "location": "동탄",
+    "url": "https://chvu.co.kr/campaign/207200",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기/화성]탑바디핏",
+    "source": "모아알림",
+    "location": "화성",
+    "url": "https://chvu.co.kr/campaign/207194",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[경기/성남]헬스보이짐PT&기구필라테스 미금점",
+    "source": "모아알림",
+    "location": "성남",
+    "url": "https://chvu.co.kr/campaign/207193",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[성남/야탑] 야탑 먹거리 참치 맛집 달인참치 추천★",
+    "source": "모아알림",
+    "location": "성남",
+    "url": "https://www.reviewplace.co.kr/pr/?id=327431&rp_apply_refresh=20260814_pc_apply_return2",
+    "weekend_status": "no",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
     "title": "[경기/수원]블랙래쉬 수원인계본점",
     "source": "모아알림",
     "location": "수원",
@@ -144,7 +554,7 @@
     "source": "모아알림",
     "location": "수원",
     "url": "https://www.mrblog.net/campaigns/1159986",
-    "weekend_status": "no",
+    "weekend_status": "unknown",
     "drive_minutes": null,
     "recruitment_status": "unknown",
     "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
@@ -537,7 +947,7 @@
     "source": "모아알림",
     "location": "성남",
     "url": "https://www.real-review.kr/project/d6E-tFIhLt7TVOEXGAdjM4a8M7Q/",
-    "weekend_status": "possible",
+    "weekend_status": "unknown",
     "drive_minutes": null,
     "recruitment_status": "unknown",
     "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
@@ -903,20 +1313,20 @@
     "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
   },
   {
-    "title": "[수원] 듀온SMP 눈썹문신",
+    "title": "[용인] 위드민",
     "source": "모아알림",
-    "location": "수원",
-    "url": "https://www.seoulouba.co.kr/campaign/?c=440236",
+    "location": "용인",
+    "url": "https://www.seoulouba.co.kr/campaign/?c=440269",
     "weekend_status": "no",
     "drive_minutes": null,
     "recruitment_status": "unknown",
     "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
   },
   {
-    "title": "[용인] 위드민",
+    "title": "[수원] 듀온SMP 눈썹문신",
     "source": "모아알림",
-    "location": "용인",
-    "url": "https://www.seoulouba.co.kr/campaign/?c=440269",
+    "location": "수원",
+    "url": "https://www.seoulouba.co.kr/campaign/?c=440236",
     "weekend_status": "no",
     "drive_minutes": null,
     "recruitment_status": "unknown",
@@ -1040,246 +1450,6 @@
     "location": "용인",
     "url": "https://chvu.co.kr/campaign/206792",
     "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[경기 수원시] 타임투리햅 재활운동센터",
-    "source": "모아알림",
-    "location": "수원",
-    "url": "https://assaview.co.kr/campaign.php?cp_id=1796350451146",
-    "weekend_status": "no",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[경기/용인]숨필라테스 앤 부띠끄",
-    "source": "모아알림",
-    "location": "용인",
-    "url": "https://chvu.co.kr/campaign/206798",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[안양] 하라주쿠헤어 안양점",
-    "source": "모아알림",
-    "location": "안양",
-    "url": "https://www.revu.net/campaign/1452874",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[경기/군포]베러댄QED아카데미골프스쿨",
-    "source": "모아알림",
-    "location": "군포",
-    "url": "https://chvu.co.kr/campaign/206789",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[경기/수원]트두헤어",
-    "source": "모아알림",
-    "location": "수원",
-    "url": "https://chvu.co.kr/campaign/206766",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[성남] 에이로그스튜디오",
-    "source": "모아알림",
-    "location": "성남",
-    "url": "https://www.revu.net/campaign/1452868",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[경기 안양시] 팔로 범계점",
-    "source": "모아알림",
-    "location": "안양",
-    "url": "https://assaview.co.kr/campaign.php?cp_id=1796901337718",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[경기 용인] 신봉동 프리미엄 게장 무한리필 끝판왕!! [예송원 간장게장] #프리미엄 #간장게장 #무한리필",
-    "source": "모아알림",
-    "location": "용인",
-    "url": "https://cometoplay.kr/item.php?it_id=1796954329&category_id=001",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 접속 실패: HTTPSConnectionPool(host='cometoplay.kr', port=443): Max retries exceeded with url: /item.php?it_id="
-  },
-  {
-    "title": "[경기 동탄] 동탄에 용인에서 최고핫한 화덕피자 맛집이 떳다! [피제리아다문 동탄] #2동탄 #동탄목동 #라자냐 #화덕피자",
-    "source": "모아알림",
-    "location": "동탄",
-    "url": "https://cometoplay.kr/item.php?it_id=1796957040&category_id=001",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 접속 실패: HTTPSConnectionPool(host='cometoplay.kr', port=443): Max retries exceeded with url: /item.php?it_id="
-  },
-  {
-    "title": "[병점] 기억하고싶은날엔",
-    "source": "모아알림",
-    "location": "화성",
-    "url": "https://www.revu.net/campaign/1452752",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[수원] 늘상뷰티",
-    "source": "모아알림",
-    "location": "수원",
-    "url": "https://www.revu.net/campaign/1452803",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[경기 화성] 화성 남양을 대표하는 예쁜 꽃들이 있는 꽃집! [남양꽃집 페아라플라워 조경] #남양꽃집 #24시꽃집 #예쁜꽃집 #화성꽃집",
-    "source": "모아알림",
-    "location": "화성",
-    "url": "https://cometoplay.kr/item.php?it_id=1796952934&category_id=001",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 접속 실패: HTTPSConnectionPool(host='cometoplay.kr', port=443): Max retries exceeded with url: /item.php?it_id="
-  },
-  {
-    "title": "[수원 권선] 진한 고기국물에 고명 듬~뿍 올라간 국밥과 육전이 맛있는 수원대표 국밥집 [더올바른밥상 수원점] #수원구운동 #고기국밥 #육전 #수원국밥집",
-    "source": "모아알림",
-    "location": "수원",
-    "url": "https://cometoplay.kr/item.php?it_id=1796949607&category_id=001",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 접속 실패: HTTPSConnectionPool(host='cometoplay.kr', port=443): Max retries exceeded with url: /item.php?it_id="
-  },
-  {
-    "title": "[경기 안양] 삼막사 맛집! 아삭아삭한 콩나물과 매콤한 해물의 만남! 해물찜 전문 맛집 [김영희강남동태찜] #삼막사맛집 #안양맛집 #만안구맛집",
-    "source": "모아알림",
-    "location": "안양",
-    "url": "https://cometoplay.kr/item.php?it_id=1796949547&category_id=001",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 접속 실패: HTTPSConnectionPool(host='cometoplay.kr', port=443): Max retries exceeded with url: /item.php?it_id="
-  },
-  {
-    "title": "[경기 수원] 수원 양꼬치 맛집으로 유명한 정통중식맛집 [귀빈루 수원남문점] #수원양꼬치맛집 #중국요리 #수원남문맛집",
-    "source": "모아알림",
-    "location": "수원",
-    "url": "https://cometoplay.kr/item.php?it_id=1796949316&category_id=001",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 접속 실패: HTTPSConnectionPool(host='cometoplay.kr', port=443): Max retries exceeded with url: /item.php?it_id="
-  },
-  {
-    "title": "국밥 참 맛있는 집 분당정자점",
-    "source": "모아알림",
-    "location": "성남",
-    "url": "https://www.mrblog.net/campaigns/1158963",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "삼미회관 안양평촌",
-    "source": "모아알림",
-    "location": "안양",
-    "url": "https://www.mrblog.net/campaigns/1159304",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "소담촌 롯데마트수원권선점",
-    "source": "모아알림",
-    "location": "수원",
-    "url": "https://www.mrblog.net/campaigns/1159254",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[경기/화성] 눈썹 반영구로 눈썹 모양 변신해 보세요!",
-    "source": "모아알림",
-    "location": "화성",
-    "url": "https://www.xn--5y2bw0fi0u.kr/cv_campaign.php?cp_id=1796873656",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[용인/분당] 아이오유브로우 눈썹문신(남/녀)",
-    "source": "모아알림",
-    "location": "용인",
-    "url": "https://www.seoulouba.co.kr/campaign/?c=440192",
-    "weekend_status": "no",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[수원] 공간플러스 영통점",
-    "source": "모아알림",
-    "location": "수원",
-    "url": "https://www.seoulouba.co.kr/campaign/?c=440073",
-    "weekend_status": "no",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[분당]고봉집",
-    "source": "모아알림",
-    "location": "성남",
-    "url": "https://www.seoulouba.co.kr/campaign/?c=439029",
-    "weekend_status": "no",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[경기/수원]김민정스킨바디 레아쥬에너지테라피등관리",
-    "source": "모아알림",
-    "location": "수원",
-    "url": "https://chvu.co.kr/campaign/206710",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[경기/의왕] 따스한 꿈을 꾸는 작업실에서 힐링하고 가세요~",
-    "source": "모아알림",
-    "location": "의왕",
-    "url": "https://www.reviewplace.co.kr/pr/?id=326412&rp_apply_refresh=20260814_pc_apply_return2",
-    "weekend_status": "no",
     "drive_minutes": null,
     "recruitment_status": "unknown",
     "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
