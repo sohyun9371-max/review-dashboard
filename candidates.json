@@ -1,5 +1,95 @@
 [
   {
+    "title": "청산별곡 백운호수점",
+    "source": "모아알림",
+    "location": "의왕",
+    "url": "https://www.mrblog.net/campaigns/1163706",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "비비립스튜디오",
+    "source": "모아알림",
+    "location": "안양",
+    "url": "https://www.mrblog.net/campaigns/1162708",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "명랑핫도그 분당수내점",
+    "source": "모아알림",
+    "location": "분당",
+    "url": "https://www.mrblog.net/campaigns/1163712",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
+    "title": "[수원] 메가스파사우나",
+    "source": "모아알림",
+    "location": "수원",
+    "url": "https://www.seoulouba.co.kr/campaign/?c=442162",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 접속 실패: HTTPSConnectionPool(host='www.seoulouba.co.kr', port=443): Max retries exceeded with url: /campaign/"
+  },
+  {
+    "title": "[용인] 위드민",
+    "source": "모아알림",
+    "location": "용인",
+    "url": "https://www.seoulouba.co.kr/campaign/?c=442135",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 접속 실패: HTTPSConnectionPool(host='www.seoulouba.co.kr', port=443): Max retries exceeded with url: /campaign/"
+  },
+  {
+    "title": "[분당] 주블링&스킨52",
+    "source": "모아알림",
+    "location": "성남",
+    "url": "https://www.seoulouba.co.kr/campaign/?c=442147",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 접속 실패: HTTPSConnectionPool(host='www.seoulouba.co.kr', port=443): Max retries exceeded with url: /campaign/"
+  },
+  {
+    "title": "[군포] 뷰티나나",
+    "source": "모아알림",
+    "location": "군포",
+    "url": "https://www.seoulouba.co.kr/campaign/?c=442149",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 접속 실패: HTTPSConnectionPool(host='www.seoulouba.co.kr', port=443): Max retries exceeded with url: /campaign/"
+  },
+  {
+    "title": "[용인] 이지슬림 EMS 용인수지점",
+    "source": "모아알림",
+    "location": "용인",
+    "url": "https://www.seoulouba.co.kr/campaign/?c=442156",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 접속 실패: HTTPSConnectionPool(host='www.seoulouba.co.kr', port=443): Max retries exceeded with url: /campaign/"
+  },
+  {
+    "title": "[경기 의왕시] 의왕 미담은에스텍",
+    "source": "모아알림",
+    "location": "의왕",
+    "url": "https://assaview.co.kr/campaign.php?cp_id=1798102253551",
+    "weekend_status": "unknown",
+    "drive_minutes": null,
+    "recruitment_status": "unknown",
+    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+  },
+  {
     "title": "[안양] 바니앤피그 본점",
     "source": "모아알림",
     "location": "안양",
@@ -1059,7 +1149,7 @@
     "weekend_status": "unknown",
     "drive_minutes": null,
     "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
+    "verification_note": "원문 접속 실패: 504 Server Error: Gateway Timeout for url: https://bqueens.net/taste/1711155"
   },
   {
     "title": "[경기 오산] 바른몸 바디케어 2 - 1차 [경기 오산] 바른몸 바디케어 2",
@@ -1511,36 +1601,5 @@
     "drive_minutes": null,
     "recruitment_status": "unknown",
     "verification_note": "원문 접속 실패: HTTPSConnectionPool(host='www.seoulouba.co.kr', port=443): Max retries exceeded with url: /campaign/"
-  },
-  {
-    "title": "헬키푸키 분당정자점",
-    "source": "모아알림",
-    "location": "성남",
-    "url": "https://www.mrblog.net/campaigns/1161439",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[경기/수원] 남성 커트/펌 받으러 오세요!",
-    "source": "모아알림",
-    "location": "수원",
-    "url": "https://www.xn--5y2bw0fi0u.kr/cv_campaign.php?cp_id=1797490176",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "unknown",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증"
-  },
-  {
-    "title": "[수원] 굿카페",
-    "source": "모아알림",
-    "location": "수원",
-    "url": "https://tble.kr/campaigns/100001324",
-    "weekend_status": "unknown",
-    "drive_minutes": null,
-    "recruitment_status": "expired",
-    "verification_note": "원문 자동 확인(요일·마감일 추출은 참고용). 정확한 방문주소 및 실시간 차량 이동시간 미검증",
-    "deadline": "2026-12-18"
   }
 ]
